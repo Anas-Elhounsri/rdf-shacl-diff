@@ -4,7 +4,7 @@
   "name": "rdf-shacl-diff",
   "version": "0.3.0",
   "description": "Structural diff of SHACL shapes across RDF dataset versions.",
-  "identifier": "rdfShaclDiff",
+  "identifier": "https://doi.org/10.5281/zenodo.7654321",
   "codeRepository": " https://github.com/Anas-Elhounsri/rdf-shacl-diff",
   "readme": "https://github.com/Anas-Elhounsri/rdf-shacl-diff/blob/main/README.md",
   "license": "Apache-2.0",
